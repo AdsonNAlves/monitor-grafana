@@ -85,7 +85,7 @@ Exemplos (screenshots deste repositório):
 
 ## Autor / Manutenção
 
-- **Adson Nogueira Alves** — contato: adson.nogueira@fit-tecnologia.org.br
+- **Adson Nogueira Alves** — contato: adsonnalves@gmail.com
 
 ## Licença
 

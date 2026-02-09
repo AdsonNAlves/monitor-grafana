@@ -82,3 +82,11 @@ Exemplos (screenshots deste repositório):
 
 - Os dados persistem em volumes (`prometheus-data` e `grafana-data`).
 - O Prometheus usa o arquivo [prometheus.yml](prometheus.yml) montado como read-only.
+
+## Autor / Manutenção
+
+- **Adson Nogueira Alves** — contato: adson.nogueira@fit-tecnologia.org.br
+
+## Licença
+
+Este projeto é licenciado sob a licença **MIT** — veja o arquivo [LICENSE](LICENSE).
